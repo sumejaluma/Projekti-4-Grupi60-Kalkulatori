@@ -39,6 +39,3 @@ int main() {
 
     return 0;
 }
-double shumezimi(double a, double b) {
-    return a * b;
-    }
