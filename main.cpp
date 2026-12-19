@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-
+double zbritja(double a, double b);
 double pjesetimi(double a, double b);
 
 int main() {
@@ -9,7 +9,7 @@ int main() {
     int zgjedhja;
 
     cout << "===== KALKULATORI =====" << endl;
-
+    cout << "2. Zbritja" << endl;
    
     cout << "4. Pjesetimi" << endl;
 
@@ -20,7 +20,9 @@ int main() {
     cin >> a >> b;
 
     switch (zgjedhja) {
-
+        case 2:
+    cout << "Rezultati: " << zbritja(a, b);
+    break;
        
         case 4:
             if (b != 0)
